@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "notes": "Laitetutka: laitteen tarkemmat tiedot, omat nimet ja tallennetut laitteet.",
-  "apk": "datatyokalu-0.9.apk",
-  "sha256": "0e2cd4a2764abda39daef71008f4c1ead48f3eb568b58e2023da2305380fe4f1"
+  "versionCode": 10,
+  "versionName": "0.10",
+  "notes": "Äänianalyysi: tallennus, silmukkatoisto ja taajuudet 24 kHz:iin asti.",
+  "apk": "datatyokalu-0.10.apk",
+  "sha256": "59f5d062ca060ccb661c7eed6adb417f113c6de7a458835495429769b0e66d83"
 }
