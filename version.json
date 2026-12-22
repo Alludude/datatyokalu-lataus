@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14",
-  "notes": "Chat: teksti ja bitit näkyvät livenä. Valitse 1, 2 tai 4 bittiä säveleen, 1–4 kanavaa ja sävelen kesto. Vastaanottaja säätyy itse. Molempiin puhelimiin tarvitaan 0.14.",
-  "apk": "datatyokalu-0.14.apk",
-  "sha256": "cc97d71e648ed1d8c7a010d17a496157d8b7edb33637f4ae27787ffaf5e10d23"
+  "versionCode": 15,
+  "versionName": "0.15",
+  "notes": "Chat: neljän merkin nimimerkki, ja kuittaus kertoo, kuka viestin sai. Salaman ja infrapunan vastaanottoon voi valita minkä tahansa kameran.",
+  "apk": "datatyokalu-0.15.apk",
+  "sha256": "97bb792ced3e96881f786964a4dcbb6c1094f3ec553ec7ad64516444e67478de"
 }
