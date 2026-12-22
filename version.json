@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "notes": "Uusi työkalu: liikkeen korostus kameralla ja videolla.",
-  "apk": "datatyokalu-0.3.apk",
-  "sha256": "447755fb731023d5d1f2f58fa2c4fd297797f4fac86567089a1ed541b786d990"
+  "versionCode": 4,
+  "versionName": "0.4",
+  "notes": "Uusi työkalu: satelliitit taivaalla ja niiden signaalit.",
+  "apk": "datatyokalu-0.4.apk",
+  "sha256": "e8be099b135d1b58cc7f76d47eb578f7c6dc5c392830298725a8c3d29d3be840"
 }
