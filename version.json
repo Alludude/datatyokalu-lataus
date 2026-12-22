@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "notes": "Äänianalyysi: zoomaus haluttuihin taajuuksiin.",
-  "apk": "datatyokalu-0.11.apk",
-  "sha256": "991f7d81860754634b55b09d94c7cb84173f6f50418f3e373bdaa663e971a0ab"
+  "versionCode": 12,
+  "versionName": "0.12",
+  "notes": "Uusi työkalu: chat äänellä, salamalla ja infrapunalla.",
+  "apk": "datatyokalu-0.12.apk",
+  "sha256": "a79bbb0f6f2b7682376d2d2200822ff2acc7cdcc9b27cb945819ca035a187507"
 }
