@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "notes": "Satelliittikartta: zoomaus, aikasäädin radoille, satelliittien etäisyydet ja tutut tähdet.",
-  "apk": "datatyokalu-0.7.apk",
-  "sha256": "88fb33addebb9a2fce051b28ec4ef11116a7ecc948c07db86777036a0bea3912"
+  "versionCode": 8,
+  "versionName": "0.8",
+  "notes": "Uudet työkalut: laitetutka Bluetooth-laitteiden etsintään ja dronetutka.",
+  "apk": "datatyokalu-0.8.apk",
+  "sha256": "58e207f534dec942686053cd2ce85f0db2dd4f9b41d8cb29494d92b90e06c70d"
 }
