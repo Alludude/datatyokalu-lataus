@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "notes": "Äänianalyysi: tallennus, silmukkatoisto ja taajuudet 24 kHz:iin asti.",
-  "apk": "datatyokalu-0.10.apk",
-  "sha256": "59f5d062ca060ccb661c7eed6adb417f113c6de7a458835495429769b0e66d83"
+  "versionCode": 11,
+  "versionName": "0.11",
+  "notes": "Äänianalyysi: zoomaus haluttuihin taajuuksiin.",
+  "apk": "datatyokalu-0.11.apk",
+  "sha256": "991f7d81860754634b55b09d94c7cb84173f6f50418f3e373bdaa663e971a0ab"
 }
