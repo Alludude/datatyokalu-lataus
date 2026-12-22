@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.15",
-  "notes": "Chat: neljän merkin nimimerkki, ja kuittaus kertoo, kuka viestin sai. Salaman ja infrapunan vastaanottoon voi valita minkä tahansa kameran.",
-  "apk": "datatyokalu-0.15.apk",
-  "sha256": "97bb792ced3e96881f786964a4dcbb6c1094f3ec553ec7ad64516444e67478de"
+  "versionCode": 16,
+  "versionName": "0.16",
+  "notes": "Chat: uusi Mesh-välilehti. Viestit kulkevat puhelimesta toiseen Bluetoothilla ja Wi-Fillä ilman paritusta ja nettiä, ja jokainen puhelin välittää niitä eteenpäin.",
+  "apk": "datatyokalu-0.16.apk",
+  "sha256": "ab7d9865dfc95d0fb93a41dee0dc303a11c42f926e6458a94c266f2012985fc0"
 }
