@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "notes": "Uudet työkalut: laitetutka Bluetooth-laitteiden etsintään ja dronetutka.",
-  "apk": "datatyokalu-0.8.apk",
-  "sha256": "58e207f534dec942686053cd2ce85f0db2dd4f9b41d8cb29494d92b90e06c70d"
+  "versionCode": 9,
+  "versionName": "0.9",
+  "notes": "Laitetutka: laitteen tarkemmat tiedot, omat nimet ja tallennetut laitteet.",
+  "apk": "datatyokalu-0.9.apk",
+  "sha256": "0e2cd4a2764abda39daef71008f4c1ead48f3eb568b58e2023da2305380fe4f1"
 }
