@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "notes": "Lyhyempi mikin viive ja päivitys suoraan sovelluksesta.",
-  "apk": "datatyokalu-0.2.apk",
-  "sha256": "16ac78175d3eecb69b4118a7e6d050f5fc8206a240412a0bdec5dab0c4cf417f"
+  "versionCode": 3,
+  "versionName": "0.3",
+  "notes": "Uusi työkalu: liikkeen korostus kameralla ja videolla.",
+  "apk": "datatyokalu-0.3.apk",
+  "sha256": "447755fb731023d5d1f2f58fa2c4fd297797f4fac86567089a1ed541b786d990"
 }
