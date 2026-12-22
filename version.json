@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "notes": "Satelliittien liikeradat ja vahvuuskartta.",
-  "apk": "datatyokalu-0.6.apk",
-  "sha256": "ad9b5a01df1a473bd523ddd8f96aed1290eea4f4c33b897828901a1fb9d223bd"
+  "versionCode": 7,
+  "versionName": "0.7",
+  "notes": "Satelliittikartta: zoomaus, aikasäädin radoille, satelliittien etäisyydet ja tutut tähdet.",
+  "apk": "datatyokalu-0.7.apk",
+  "sha256": "88fb33addebb9a2fce051b28ec4ef11116a7ecc948c07db86777036a0bea3912"
 }
