@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.16",
-  "notes": "Chat: uusi Mesh-välilehti. Viestit kulkevat puhelimesta toiseen Bluetoothilla ja Wi-Fillä ilman paritusta ja nettiä, ja jokainen puhelin välittää niitä eteenpäin.",
-  "apk": "datatyokalu-0.16.apk",
-  "sha256": "ab7d9865dfc95d0fb93a41dee0dc303a11c42f926e6458a94c266f2012985fc0"
+  "versionCode": 17,
+  "versionName": "0.17",
+  "notes": "Laitetutka: pyörähdä kerran ympäri, niin näet kuviona, mistä suunnasta laite kuuluu.",
+  "apk": "datatyokalu-0.17.apk",
+  "sha256": "e9da5183b6cfc0b4cc191799b9c03afca789002a8687592b920bde0c666587ab"
 }
