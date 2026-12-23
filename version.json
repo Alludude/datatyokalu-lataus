@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.17",
-  "notes": "Laitetutka: pyörähdä kerran ympäri, niin näet kuviona, mistä suunnasta laite kuuluu.",
-  "apk": "datatyokalu-0.17.apk",
-  "sha256": "e9da5183b6cfc0b4cc191799b9c03afca789002a8687592b920bde0c666587ab"
+  "versionCode": 18,
+  "versionName": "0.18",
+  "notes": "Laitetutka: kuva ja tarkempi ohje siitä, miten puhelinta pidetään pyörähdyksen aikana.",
+  "apk": "datatyokalu-0.18.apk",
+  "sha256": "f51bf4cd6fee8f41ea6db4fc451063743437aa2bfb60dd0ba33bc71a774b1f58"
 }
