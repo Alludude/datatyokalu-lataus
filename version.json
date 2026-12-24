@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18",
-  "notes": "Laitetutka: kuva ja tarkempi ohje siitä, miten puhelinta pidetään pyörähdyksen aikana.",
-  "apk": "datatyokalu-0.18.apk",
-  "sha256": "f51bf4cd6fee8f41ea6db4fc451063743437aa2bfb60dd0ba33bc71a774b1f58"
+  "versionCode": 19,
+  "versionName": "0.19",
+  "notes": "Uusi työkalu: kaikututka. Testaa mikit ja kaiuttimet, kartoittaa huoneen valitulla taajuudella ja huomaa liikkeen.",
+  "apk": "datatyokalu-0.19.apk",
+  "sha256": "695a413dc2be1e4ba20973b86294f0e46ed3da9489d08a8b711a1fc479d851b4"
 }
