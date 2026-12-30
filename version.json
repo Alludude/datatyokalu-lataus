@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.23",
-  "notes": "Uusi työkalu: Sähkön hinta. Näet pörssisähkön hinnan siirtoineen ja milloin pesukone kannattaa käynnistää.",
-  "apk": "datatyokalu-0.23.apk",
-  "sha256": "0b1330b630eeb32b8386f717cde3be1a33dc9615cc01674870f4171cebe5e8c8"
+  "versionCode": 24,
+  "versionName": "0.24",
+  "notes": "Sähkön hinta: jokaisella laitteella on nyt kulutusprofiilit vaiheittain, ja voit muokata niitä.",
+  "apk": "datatyokalu-0.24.apk",
+  "sha256": "7de69a6d8b437bee03dacd0411b3b25a615b617f692e5eb43dcaba2021018fb9"
 }
