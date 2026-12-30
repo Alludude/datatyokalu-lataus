@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.22",
-  "notes": "Tekoäly: vastauksissa näkyvät nyt otsikot, lihavointi, luettelot, koodi ja taulukot.",
-  "apk": "datatyokalu-0.22.apk",
-  "sha256": "a0cca22365f53dc4fbfc8e4ff90ddac58e854565674a77a33134ddd9f89e0f97"
+  "versionCode": 23,
+  "versionName": "0.23",
+  "notes": "Uusi työkalu: Sähkön hinta. Näet pörssisähkön hinnan siirtoineen ja milloin pesukone kannattaa käynnistää.",
+  "apk": "datatyokalu-0.23.apk",
+  "sha256": "0b1330b630eeb32b8386f717cde3be1a33dc9615cc01674870f4171cebe5e8c8"
 }
