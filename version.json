@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.21",
-  "notes": "Uusi työkalu: Tekoäly. Keskustele tietokoneella pyörivän tekoälyn kanssa. Vaatii tunnuksen.",
-  "apk": "datatyokalu-0.21.apk",
-  "sha256": "fa8a4cab81d292d1a1d1e5ea8acf29411813396cbd6fd02b180f85cc663214e5"
+  "versionCode": 22,
+  "versionName": "0.22",
+  "notes": "Tekoäly: vastauksissa näkyvät nyt otsikot, lihavointi, luettelot, koodi ja taulukot.",
+  "apk": "datatyokalu-0.22.apk",
+  "sha256": "a0cca22365f53dc4fbfc8e4ff90ddac58e854565674a77a33134ddd9f89e0f97"
 }
