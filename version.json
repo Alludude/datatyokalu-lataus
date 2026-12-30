@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.19",
-  "notes": "Uusi työkalu: kaikututka. Testaa mikit ja kaiuttimet, kartoittaa huoneen valitulla taajuudella ja huomaa liikkeen.",
-  "apk": "datatyokalu-0.19.apk",
-  "sha256": "695a413dc2be1e4ba20973b86294f0e46ed3da9489d08a8b711a1fc479d851b4"
+  "versionCode": 20,
+  "versionName": "0.20",
+  "notes": "Uusi työkalu: STL-katselu. Näyttää 3D-mallit joka suunnasta varjostettuna ja avaa STL-tiedostot suoraan puhelimen tiedostoista.",
+  "apk": "datatyokalu-0.20.apk",
+  "sha256": "95d9eb95dbd106ebe251e8ca90be6ab61ee79eda56f3ec10629a15324708a352"
 }
