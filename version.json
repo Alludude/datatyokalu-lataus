@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.20",
-  "notes": "Uusi työkalu: STL-katselu. Näyttää 3D-mallit joka suunnasta varjostettuna ja avaa STL-tiedostot suoraan puhelimen tiedostoista.",
-  "apk": "datatyokalu-0.20.apk",
-  "sha256": "95d9eb95dbd106ebe251e8ca90be6ab61ee79eda56f3ec10629a15324708a352"
+  "versionCode": 21,
+  "versionName": "0.21",
+  "notes": "Uusi työkalu: Tekoäly. Keskustele tietokoneella pyörivän tekoälyn kanssa. Vaatii tunnuksen.",
+  "apk": "datatyokalu-0.21.apk",
+  "sha256": "fa8a4cab81d292d1a1d1e5ea8acf29411813396cbd6fd02b180f85cc663214e5"
 }
